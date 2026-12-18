@@ -1,0 +1,1533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index, follow" />
+  <meta
+    name="description"
+    content="MGSML SKY PROJECT is a team-built digital ecosystem by MaxGrit Apps Studio featuring 20 token types (Sky Token, Bullish Token, Joker Token), EyeLook social video platform, games, chat club, e-commerce, and Sky Exchange. Concept origin: 2000; Official birthday: December 25, 2026."
+  />
+  <meta
+    name="keywords"
+    content="MGSML SKY PROJECT, MaxGrit Apps Studio, MaxGrid Up Studio, Sky Token, Bullish Token, Joker Token, EyeLook, Sky Exchange, Max Grid Browser, December 25 2026"
+  />
+  <link
+    rel="canonical"
+    href="https://mexgrid.github.io/mgsml-sky-project-ecosystem/"
+  />
+  <meta
+    property="og:title"
+    content="MGSML SKY PROJECT — Official Mining, News &amp; Ecosystem Hub | MaxGrit Apps Studio"
+  />
+  <meta
+    property="og:description"
+    content="Official birthday: December 25, 2026 (concept origin: 2000). Multi-utility mining, EyeLook, Sky Exchange, 20-token ecosystem, and app store hub by MaxGrit Apps Studio."
+  />
+  <meta property="og:type" content="website" />
+  <meta
+    property="og:url"
+    content="https://mexgrid.github.io/mgsml-sky-project-ecosystem/"
+  />
+  <title>
+    MGSML SKY PROJECT — Official Mining, News &amp; Ecosystem Hub | MaxGrit Apps Studio
+  </title>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "MaxGrit Apps Studio",
+        "alternateName": [
+          "MaxGrid Up Studio",
+          "MexGrid App Studio"
+        ],
+        "email": "mgsmlskyprojectofficial@gmail.com",
+        "description": "Team-operated software and app studio building and selling websites, Android apps, native apps, brochures, and an app-store style publishing hub.",
+        "sameAs": [
+          "https://github.com/mgsml-sky",
+          "https://www.facebook.com/profile.php?id=61597163673753",
+          "https://x.com/mgsmlskyproject",
+          "https://t.me/mgsml_sky_official_update"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "name": "MGSML SKY PROJECT",
+        "url": "https://mexgrid.github.io/mgsml-sky-project-ecosystem/",
+        "foundingDate": "2026-12-25",
+        "description": "Flagship ecosystem of MaxGrit Apps Studio. Concept planned since 2000; official birthday celebrated every December 25 starting 2026."
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #f1f5f9;
+      --surface: #ffffff;
+      --navy: #090f1d;
+      --navy-2: #111c33;
+      --blue: #0284c7;
+      --blue-dark: #1e3a8a;
+      --teal: #0d9488;
+      --gold: #facc15;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #cbd5e1;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    .broadcast-bar {
+      background: linear-gradient(90deg, #090f1d, #1e3a8a, #0f766e);
+      color: #ffffff;
+      padding: 12px 16px;
+      font-size: 15px;
+      font-weight: 700;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      border-bottom: 2px solid var(--gold);
+      text-align: center;
+    }
+
+    .broadcast-pill {
+      background: var(--gold);
+      color: #090f1d;
+      font-size: 12.5px;
+      font-weight: 900;
+      padding: 4px 12px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      flex-shrink: 0;
+    }
+
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 90;
+      background: rgba(9, 15, 29, 0.97);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 14px 18px;
+      color: #ffffff;
+    }
+
+    .nav-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: #ffffff;
+    }
+
+    .nav-logo {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #38bdf8, #14b8a6, #facc15);
+      color: #090f1d;
+      font-weight: 900;
+      font-size: 21px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .nav-title {
+      font-size: 18.5px;
+      font-weight: 900;
+      letter-spacing: 0.4px;
+    }
+
+    .nav-sub {
+      font-size: 13px;
+      color: #93c5fd;
+      font-weight: 600;
+    }
+
+    .menu-btn {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1.5px solid rgba(250, 204, 21, 0.7);
+      color: #facc15;
+      border-radius: 11px;
+      padding: 10px 16px;
+      font-size: 16px;
+      font-weight: 900;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .menu-btn:hover {
+      background: rgba(250, 204, 21, 0.22);
+    }
+
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 6, 23, 0.76);
+      z-index: 150;
+      display: none;
+      justify-content: flex-end;
+    }
+
+    .drawer-backdrop.open {
+      display: flex;
+    }
+
+    .drawer-panel {
+      width: 310px;
+      max-width: 88vw;
+      background: #0b1324;
+      color: #ffffff;
+      height: 100%;
+      padding: 22px 18px;
+      border-left: 2px solid var(--gold);
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      overflow-y: auto;
+    }
+
+    .drawer-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 12px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+      margin-bottom: 6px;
+    }
+
+    .drawer-link {
+      display: block;
+      text-decoration: none;
+      color: #f1f5f9;
+      background: rgba(255, 255, 255, 0.07);
+      padding: 12px 15px;
+      border-radius: 11px;
+      font-size: 15.5px;
+      font-weight: 700;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .drawer-link:hover {
+      background: rgba(56, 189, 248, 0.2);
+      color: #ffffff;
+    }
+
+    .drawer-admin-btn {
+      margin-top: 8px;
+      background: linear-gradient(90deg, #facc15, #eab308);
+      color: #090f1d;
+      border: none;
+      border-radius: 11px;
+      padding: 14px 16px;
+      font-size: 15.5px;
+      font-weight: 900;
+      cursor: pointer;
+      text-align: left;
+    }
+
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 20px 16px 52px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #090f1d 0%, #1e3a8a 52%, #0284c7 100%);
+      color: #ffffff;
+      border-radius: 18px;
+      padding: 34px 24px;
+      margin-bottom: 24px;
+      box-shadow: 0 14px 30px rgba(15, 23, 42, 0.2);
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: rgba(250, 204, 21, 0.18);
+      border: 1px solid rgba(250, 204, 21, 0.55);
+      color: #fde047;
+      font-size: 13px;
+      font-weight: 800;
+      padding: 6px 15px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      font-size: 31px;
+      line-height: 1.25;
+      font-weight: 900;
+      margin-bottom: 14px;
+    }
+
+    .hero p {
+      font-size: 16.5px;
+      color: #e2e8f0;
+      max-width: 860px;
+      margin-bottom: 18px;
+    }
+
+    .origin-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .origin-chip {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      color: #ffffff;
+      padding: 7px 14px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn-gold {
+      background: var(--gold);
+      color: #090f1d;
+      text-decoration: none;
+      font-weight: 900;
+      padding: 13px 22px;
+      border-radius: 11px;
+      font-size: 15.5px;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-gold:hover {
+      filter: brightness(1.05);
+    }
+
+    .btn-outline-light {
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.38);
+      text-decoration: none;
+      font-weight: 800;
+      padding: 13px 20px;
+      border-radius: 11px;
+      font-size: 15.5px;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      cursor: pointer;
+    }
+
+    .section-card {
+      background: var(--surface);
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 24px 22px;
+      margin-bottom: 24px;
+      box-shadow: 0 6px 16px rgba(15, 23, 42, 0.05);
+    }
+
+    .section-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .section-title {
+      font-size: 23px;
+      font-weight: 900;
+      color: #0f172a;
+      border-left: 5px solid var(--blue);
+      padding-left: 13px;
+    }
+
+    .overview-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 15px;
+      margin-top: 14px;
+    }
+
+    .overview-box {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 13px;
+      padding: 17px;
+    }
+
+    .overview-box h3 {
+      font-size: 17.5px;
+      color: var(--blue-dark);
+      margin-bottom: 7px;
+    }
+
+    .overview-box p {
+      font-size: 15px;
+      color: #334155;
+    }
+
+    .news-screenboard {
+      background: linear-gradient(135deg, #0b1324, #172554);
+      color: #ffffff;
+      border-radius: 16px;
+      padding: 22px;
+      border: 2px solid rgba(56, 189, 248, 0.5);
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 20px;
+      align-items: center;
+    }
+
+    .news-cat-badge {
+      display: inline-block;
+      background: #22c55e;
+      color: #052e16;
+      font-size: 13px;
+      font-weight: 900;
+      padding: 5px 13px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .news-screenboard h3 {
+      font-size: 23px;
+      font-weight: 900;
+      margin-bottom: 10px;
+      color: #ffffff;
+    }
+
+    .news-screenboard p {
+      font-size: 15.5px;
+      color: #e2e8f0;
+      margin-bottom: 16px;
+    }
+
+    .news-thumb-box {
+      width: 100%;
+      min-height: 185px;
+      max-height: 250px;
+      border-radius: 13px;
+      overflow: hidden;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .news-thumb-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+    }
+
+    .token-box {
+      border-radius: 14px;
+      padding: 20px;
+      border: 1px solid var(--border);
+    }
+
+    .token-box h3 {
+      font-size: 20px;
+      margin-bottom: 8px;
+    }
+
+    .token-box p {
+      font-size: 15.5px;
+      color: #334155;
+    }
+
+    .token-sky {
+      background: #f0f9ff;
+      border-color: #bae6fd;
+    }
+
+    .token-sky h3 {
+      color: #0369a1;
+    }
+
+    .token-bullish {
+      background: #ecfdf5;
+      border-color: #a7f3d0;
+    }
+
+    .token-bullish h3 {
+      color: #047857;
+    }
+
+    .token-joker {
+      background: #f5f3ff;
+      border-color: #ddd6fe;
+    }
+
+    .token-joker h3 {
+      color: #6d28d9;
+    }
+
+    .live-pill {
+      display: inline-block;
+      margin-top: 12px;
+      font-size: 13px;
+      font-weight: 800;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: #dcfce7;
+      color: #166534;
+    }
+
+    .upcoming-pill {
+      display: inline-block;
+      margin-top: 12px;
+      font-size: 13px;
+      font-weight: 800;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: #fef9c3;
+      color: #854d0e;
+    }
+
+    .token-summary-note {
+      margin-top: 16px;
+      padding: 14px 16px;
+      background: #f8fafc;
+      border-left: 4px solid var(--teal);
+      border-radius: 10px;
+      font-size: 15px;
+      color: #1e293b;
+    }
+
+    .module-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 13px;
+    }
+
+    .module-card {
+      background: #0f172a;
+      color: #ffffff;
+      border-radius: 13px;
+      padding: 16px 15px;
+      border: 1px solid #1e293b;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 9px;
+    }
+
+    .module-card.active-mod {
+      background: linear-gradient(135deg, #0f172a, #1e3a8a);
+      border: 1.5px solid #38bdf8;
+    }
+
+    .module-card h4 {
+      font-size: 16px;
+      font-weight: 900;
+      letter-spacing: 0.3px;
+    }
+
+    .mod-status {
+      font-size: 12.5px;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      align-self: flex-start;
+    }
+
+    .mod-status.live {
+      background: #22c55e;
+      color: #052e16;
+    }
+
+    .mod-status.upcoming {
+      background: rgba(250, 204, 21, 0.2);
+      color: #fde047;
+      border: 1px solid rgba(250, 204, 21, 0.45);
+    }
+
+    .roadmap-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+    }
+
+    .road-card {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-top: 4px solid var(--blue);
+      border-radius: 13px;
+      padding: 19px;
+    }
+
+    .road-card.birthday-phase {
+      border-top-color: #0d9488;
+      background: #f0fdfa;
+    }
+
+    .road-card.market-phase {
+      border-top-color: #eab308;
+      background: #fefce8;
+    }
+
+    .road-year {
+      font-size: 13px;
+      font-weight: 900;
+      color: var(--blue-dark);
+      text-transform: uppercase;
+      margin-bottom: 5px;
+    }
+
+    .road-card h3 {
+      font-size: 19px;
+      margin-bottom: 8px;
+      color: #0f172a;
+    }
+
+    .road-card p {
+      font-size: 15.5px;
+      color: #334155;
+    }
+
+    .links-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(225px, 1fr));
+      gap: 13px;
+    }
+
+    .social-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      text-decoration: none;
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      color: #0f172a;
+      padding: 14px 15px;
+      border-radius: 12px;
+      font-size: 15px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .social-btn.browser-highlight {
+      background: linear-gradient(135deg, #090f1d, #1e3a8a);
+      color: #facc15;
+      border: 1.5px solid var(--gold);
+    }
+
+    .support-footer-box {
+      background: #090f1d;
+      color: #ffffff;
+      border-radius: 18px;
+      padding: 28px 24px;
+      margin-bottom: 16px;
+    }
+
+    .support-footer-box h2 {
+      font-size: 22px;
+      color: #38bdf8;
+      margin-bottom: 8px;
+    }
+
+    .support-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+      margin-top: 16px;
+    }
+
+    .support-card {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 12px;
+      padding: 16px;
+    }
+
+    .support-card strong {
+      display: block;
+      color: var(--gold);
+      font-size: 15px;
+      margin-bottom: 6px;
+    }
+
+    .support-card a {
+      color: #f1f5f9;
+      text-decoration: underline;
+      font-size: 15px;
+      word-break: break-all;
+      cursor: pointer;
+    }
+
+    .youtube-bottom-strip {
+      margin-top: 20px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .footer {
+      text-align: center;
+      font-size: 14px;
+      color: var(--muted);
+      padding: 10px 0;
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 6, 23, 0.88);
+      z-index: 250;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 12px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .fullscreen-news-modal {
+      width: 100%;
+      height: 100%;
+      max-width: 980px;
+      max-height: 94vh;
+      background: #0b1324;
+      color: #ffffff;
+      border: 2px solid #38bdf8;
+      border-radius: 18px;
+      padding: 24px 22px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .admin-modal-box {
+      width: 100%;
+      max-width: 700px;
+      max-height: 92vh;
+      background: #0b1324;
+      color: #ffffff;
+      border: 2px solid var(--gold);
+      border-radius: 18px;
+      padding: 24px 22px;
+      overflow-y: auto;
+    }
+
+    .modal-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+      padding-bottom: 12px;
+    }
+
+    .close-x {
+      background: #ef4444;
+      color: #ffffff;
+      border: none;
+      border-radius: 10px;
+      padding: 8px 15px;
+      font-size: 14.5px;
+      font-weight: 900;
+      cursor: pointer;
+    }
+
+    .field-group {
+      margin-bottom: 13px;
+    }
+
+    .field-group label {
+      display: block;
+      font-size: 14px;
+      font-weight: 800;
+      color: #e2e8f0;
+      margin-bottom: 6px;
+    }
+
+    .field-group input,
+    .field-group select,
+    .field-group textarea {
+      width: 100%;
+      background: #050a14;
+      color: #ffffff;
+      border: 1px solid rgba(56, 189, 248, 0.5);
+      border-radius: 10px;
+      padding: 11px 13px;
+      font-size: 15px;
+      font-family: inherit;
+    }
+
+    .admin-subcard {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 14px;
+      padding: 17px;
+      margin-bottom: 18px;
+    }
+
+    .admin-subcard h4 {
+      color: var(--gold);
+      font-size: 17px;
+      margin-bottom: 12px;
+    }
+
+    .save-status {
+      font-size: 14px;
+      font-weight: 800;
+      color: #4ade80;
+      margin-top: 10px;
+      min-height: 22px;
+    }
+  </style>
+</head>
+<body>
+  <div class="broadcast-bar">
+    <span class="broadcast-pill">Broadcast</span>
+    <span id="topBroadcastText">
+      Official Birthday: December 25, 2026 (Concept since 2000)! Sky &amp; Bullish mining live, Joker rolling out, EyeLook &amp; 20-token hub ahead.
+    </span>
+  </div>
+
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="#top" class="nav-brand">
+        <div class="nav-logo">M</div>
+        <div>
+          <div class="nav-title">MGSML SKY PROJECT</div>
+          <div class="nav-sub">MaxGrit Apps Studio &bull; Team Ecosystem, Mining &amp; EyeLook</div>
+        </div>
+      </a>
+      <button type="button" class="menu-btn" id="openMenuBtn" aria-label="Open Menu">&#9776; Menu</button>
+    </div>
+  </header>
+
+  <div class="drawer-backdrop" id="menuDrawer">
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <strong style="color: #facc15; font-size: 18px;">Navigation &amp; Control</strong>
+        <button type="button" class="close-x" id="closeMenuBtn">&#10005;</button>
+      </div>
+      <a href="#about-overview" class="drawer-link" onclick="closeDrawer()">Overview &amp; Studio Team</a>
+      <a href="#news-board" class="drawer-link" onclick="closeDrawer()">Daily &amp; Weekly News</a>
+      <a href="#live-tokens" class="drawer-link" onclick="closeDrawer()">20 Tokens &amp; Live Mining</a>
+      <a href="#ecosystem-modules" class="drawer-link" onclick="closeDrawer()">Ecosystem &amp; EyeLook</a>
+      <a href="#roadmap-section" class="drawer-link" onclick="closeDrawer()">2000 Concept &bull; Dec 25 Birthday</a>
+      <a href="#official-links" class="drawer-link" onclick="closeDrawer()">Official, Browser &amp; Social</a>
+      <a href="#support-section" class="drawer-link" onclick="closeDrawer()">Support &amp; YouTube</a>
+      <button type="button" class="drawer-admin-btn" id="drawerAdminBtn">Admin Panel (PIN)</button>
+    </div>
+  </div>
+
+  <main class="container" id="top">
+    <section class="hero">
+      <div class="hero-badge">Flagship Team Ecosystem &bull; Built by MaxGrit Apps Studio</div>
+      <h1>MGSML SKY PROJECT &mdash; Multi-Utility Mining, EyeLook &amp; Community Hub</h1>
+      <p>
+        Built by the <strong>MaxGrit Apps Studio</strong> team for community benefit rather than narrow personal gain, MGSML SKY PROJECT unites 20 token types (Sky Token, Bullish Token, Joker Token), EyeLook social video monetization, games, entertainment, chat club, e-commerce shopping, and Sky Exchange.
+      </p>
+      <div class="origin-strip">
+        <span class="origin-chip">Official Birthday: December 25, 2026 (Annual Festival)</span>
+        <span class="origin-chip">Concept Origin Vision: 2000</span>
+        <span class="origin-chip">Studio: MaxGrit Apps Studio (Team-Driven)</span>
+      </div>
+      <div class="btn-row">
+        <a id="heroMainLink" href="https://mgsml-sky.github.io/Mgsml-Sky-Project-HeadVersion/" target="_blank" rel="noopener noreferrer" class="btn-gold">Open Mining &amp; Sign Up Portal</a>
+        <a id="heroBrowserLink" href="https://mexgrid.github.io/mexgrid-browser/" target="_blank" rel="noopener noreferrer" class="btn-outline-light">Max Grid Browser</a>
+        <a href="#about-overview" class="btn-outline-light">Studio &amp; Overview</a>
+      </div>
+    </section>
+
+    <section class="section-card" id="about-overview">
+      <div class="section-header">
+        <h2 class="section-title">About MGSML SKY PROJECT &amp; MaxGrit Apps Studio</h2>
+        <span style="font-size: 14px; font-weight: 800; color: var(--blue);">Team Identity &amp; Services</span>
+      </div>
+      <p style="font-size: 16px; color: #1e293b; margin-bottom: 12px;">
+        <strong>MGSML SKY PROJECT</strong> is the flagship ecosystem developed by a team at <strong>MaxGrit Apps Studio</strong>. While its conceptual vision traces back to <strong>2000</strong>, its official birthday is <strong>December 25, 2026</strong>&mdash;celebrated every year thereafter. Across <strong>EyeLook</strong> creator video monetization, games, Chat Club, e-commerce shopping, and <strong>Sky Exchange</strong>, it is built for everyday participation.
+      </p>
+      <div class="overview-grid">
+        <div class="overview-box">
+          <h3>MaxGrit Apps Studio Team &amp; Sales</h3>
+          <p>Operated by a dedicated team, <strong>MaxGrit Apps Studio</strong> builds and sells custom software, websites, Android apps, native apps, and digital tools&mdash;with official brochures and progressive studio releases.</p>
+        </div>
+        <div class="overview-box">
+          <h3>App Store Hub &amp; Brochures</h3>
+          <p>Features a dedicated app-publishing and store-style distribution hub alongside studio brochures so apps, utilities, and updates stay organized in one place.</p>
+        </div>
+        <div class="overview-box">
+          <h3>20-Token Community Vision</h3>
+          <p>Designed around <strong>20 token types</strong> across project, trading, and publish categories&mdash;starting with <strong>Sky Token</strong> and <strong>Bullish Token</strong> live and <strong>Joker Token</strong> rolling out.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-card" id="news-board">
+      <div class="section-header">
+        <h2 class="section-title">Official News &amp; Update Screenboard</h2>
+        <span style="font-size: 14px; font-weight: 800; color: var(--blue);" id="newsDateLabel">Daily / Weekly Bulletin</span>
+      </div>
+      <div class="news-screenboard">
+        <div>
+          <span class="news-cat-badge" id="frontNewsCategory">Daily News</span>
+          <h3 id="frontNewsTitle">Official Birthday Dec 25, 2026 &bull; Sky &amp; Bullish Mining Live</h3>
+          <p id="frontNewsSummary">Sky Token and Bullish Token mining are active with Joker Token rolling out, celebrating the December 25, 2026 official birthday (concept since 2000) and 20-token ecosystem.</p>
+          <button type="button" class="btn-gold" id="openFullNewsBtn">Read Full-Screen News</button>
+        </div>
+        <div class="news-thumb-box" id="frontNewsThumbBox">
+          <div style="text-align: center; padding: 18px; color: #93c5fd; font-weight: 800; font-size: 15px;">
+            MGSML Official News Screenboard<br />
+            <span style="font-size: 13.5px; color: #cbd5e1;">Photo &amp; Media Preview Ready</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-card" id="live-tokens">
+      <div class="section-header">
+        <h2 class="section-title">Core Tokens &amp; 20-Token Ecosystem</h2>
+        <span style="font-size: 14px; font-weight: 800; color: var(--teal);">Total: 20 Tokens (Phased Rollout)</span>
+      </div>
+      <div class="grid-3">
+        <div class="token-box token-sky">
+          <h3>Sky Token</h3>
+          <p>Core ecosystem token actively available for mining across supported web and mobile sessions with referral support.</p>
+          <span class="live-pill">Live Now</span>
+        </div>
+        <div class="token-box token-bullish">
+          <h3>Bullish Token</h3>
+          <p>Active growth token supporting community participation and mining cycles across the MGSML Sky platform.</p>
+          <span class="live-pill">Live Now</span>
+        </div>
+        <div class="token-box token-joker">
+          <h3>Joker Token</h3>
+          <p>Community, entertainment, and gaming reward token rolling out as part of the active token lineup.</p>
+          <span class="upcoming-pill">Going Live</span>
+        </div>
+      </div>
+      <div class="token-summary-note">
+        <strong>20 Tokens Across Project, Trading &amp; Publish Categories:</strong> Our ecosystem includes <strong>20 total tokens</strong>&mdash;covering project tokens, trading tokens, and publish tokens&mdash;introduced gradually as the community expands.
+      </div>
+    </section>
+
+    <section class="section-card" id="ecosystem-modules">
+      <div class="section-header">
+        <h2 class="section-title">Platform Modules &amp; Studio Ecosystem</h2>
+        <span style="font-size: 14px; font-weight: 700; color: var(--muted);">Mining &amp; Broadcast Active &bull; EyeLook, App Store Hub, Exchange &amp; Store</span>
+      </div>
+      <div class="module-grid">
+        <div class="module-card active-mod"><h4>FREE MINING</h4><span class="mod-status live">Active Now</span></div>
+        <div class="module-card active-mod"><h4>BROADCAST</h4><span class="mod-status live">Active Now</span></div>
+        <div class="module-card"><h4>EYELOOK SOCIAL VIDEO</h4><span class="mod-status upcoming">Next Phase</span></div>
+        <div class="module-card"><h4>SKY EXCHANGE (MINI EXCHANGE)</h4><span class="mod-status upcoming">Next Phase</span></div>
+        <div class="module-card"><h4>MAXGRIT APP STORE &amp; BROCHURE</h4><span class="mod-status upcoming">Studio Hub</span></div>
+        <div class="module-card"><h4>MGSML GAMES &amp; ENTERTAINMENT</h4><span class="mod-status upcoming">Next Phase</span></div>
+        <div class="module-card"><h4>CHAT CLUB &amp; SOCIAL CLUB</h4><span class="mod-status upcoming">Next Phase</span></div>
+        <div class="module-card"><h4>E-COMMERCE SHOPPING</h4><span class="mod-status upcoming">Next Phase</span></div>
+        <div class="module-card"><h4>MAX GRID BROWSER</h4><span class="mod-status upcoming">Next Phase</span></div>
+        <div class="module-card"><h4>ADS &amp; TASKS</h4><span class="mod-status upcoming">Next Phase</span></div>
+        <div class="module-card"><h4>DIGITAL PRODUCTS</h4><span class="mod-status upcoming">Next Phase</span></div>
+        <div class="module-card"><h4>CHART CLUB &amp; SHAREHOLDERS</h4><span class="mod-status upcoming">Next Phase</span></div>
+      </div>
+    </section>
+
+    <section class="section-card" id="roadmap-section">
+      <div class="section-header"><h2 class="section-title">Origin, Official Birthday &amp; Roadmap (2000 &ndash; 2028)</h2></div>
+      <div class="roadmap-grid">
+        <div class="road-card">
+          <div class="road-year">Concept Origin &bull; 2000</div>
+          <h3>Long-Term Vision &amp; Planning</h3>
+          <p>Envisioned as a conceptual digital foundation starting in 2000 before formal multi-app execution by MaxGrit Apps Studio.</p>
+        </div>
+        <div class="road-card birthday-phase">
+          <div class="road-year">Official Birthday &bull; Dec 25, 2026</div>
+          <h3>Annual Festival &amp; Flagship Launch</h3>
+          <p>Official birthday on December 25, 2026&mdash;celebrated annually&mdash;with core mining, sign-ups, Sky Token, Bullish Token, and Joker Token.</p>
+        </div>
+        <div class="road-card">
+          <div class="road-year">Expansion &bull; 2026 &ndash; 2027</div>
+          <h3>EyeLook, Sky Exchange &amp; 20 Tokens</h3>
+          <p>Expanding EyeLook video monetization, Sky Exchange, games, Chat Club, shopping, app-store hub, and phased 20-token rollout.</p>
+        </div>
+        <div class="road-card market-phase">
+          <div class="road-year">Target Vision &bull; 2027 &ndash; 2028</div>
+          <h3>Broader Platform &amp; Listing Goals</h3>
+          <p>Long-term target toward major platform and exchange listings as community adoption and real utility grow.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-card" id="official-links">
+      <div class="section-header"><h2 class="section-title">Official Portals, Max Grid Browser, GitHub &amp; Social Media Links</h2></div>
+      <div class="links-grid" id="publicLinksGrid"></div>
+    </section>
+
+    <section class="support-footer-box" id="support-section">
+      <h2>Official Support System &amp; Community Channels</h2>
+      <p style="color: #e2e8f0; font-size: 15.5px;">For account verification, referral assistance, studio app inquiries, or mining support, contact our official Gmail or Telegram support bot below.</p>
+      <div class="support-cards">
+        <div class="support-card">
+          <strong>Official Gmail Support</strong>
+          <a id="supportGmailLink" href="mailto:mgsmlskyprojectofficial@gmail.com">mgsmlskyprojectofficial@gmail.com</a>
+        </div>
+        <div class="support-card">
+          <strong>Telegram Support Bot</strong>
+          <a id="supportTgBotLink" href="https://t.me/mgsml_sky_official_bot" target="_blank" rel="noopener noreferrer">https://t.me/mgsml_sky_official_bot</a>
+        </div>
+        <div class="support-card">
+          <strong>Telegram Official Channel</strong>
+          <a id="supportTgChannelLink" href="https://t.me/mgsml_sky_official_update" target="_blank" rel="noopener noreferrer">https://t.me/mgsml_sky_official_update</a>
+        </div>
+      </div>
+      <div class="youtube-bottom-strip">
+        <div>
+          <strong style="color: #facc15; font-size: 16px;">Watch Official Updates on YouTube</strong>
+          <div style="font-size: 14px; color: #cbd5e1;">Subscribe for tutorials, mining guides &amp; December 25 launch updates</div>
+        </div>
+        <a id="bottomYoutubeBtn" href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="btn-gold">Visit Official YouTube</a>
+      </div>
+    </section>
+
+    <div class="footer">&copy; 2026 MGSML SKY PROJECT (Official Birthday: Dec 25, 2026 &bull; Concept: 2000) &bull; Built &amp; Operated by MaxGrit Apps Studio.</div>
+  </main>
+
+  <div class="modal-backdrop" id="fullNewsModal">
+    <div class="fullscreen-news-modal">
+      <div class="modal-top">
+        <div>
+          <span class="news-cat-badge" id="modalNewsCategory">Daily News</span>
+          <h2 style="font-size: 24px; margin-top: 5px;" id="modalNewsTitle">News Title</h2>
+        </div>
+        <button type="button" class="close-x" id="closeFullNewsBtn">&#10005; Close</button>
+      </div>
+      <div id="modalNewsImageWrap" style="display: none; border-radius: 14px; overflow: hidden; max-height: 380px; border: 1px solid rgba(255,255,255,0.2);">
+        <img id="modalNewsImg" src="" alt="News Media" style="width: 100%; max-height: 380px; object-fit: cover; display: block;" />
+      </div>
+      <p id="modalNewsBody" style="font-size: 17px; line-height: 1.8; color: #f1f5f9; white-space: pre-line;"></p>
+      <div class="btn-row" style="margin-top: auto; padding-top: 14px; border-top: 1px solid rgba(255,255,255,0.14);">
+        <a id="modalYoutubeLink" href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="btn-gold" style="display: none;">Watch on YouTube</a>
+        <a id="modalFacebookLink" href="https://www.facebook.com/profile.php?id=61597163673753" target="_blank" rel="noopener noreferrer" class="btn-outline-light" style="display: none;">View on Facebook</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="pinModal">
+    <div class="admin-modal-box" style="max-width: 420px;">
+      <div class="modal-top">
+        <h3 style="color: #facc15; font-size: 19px;">Enter Admin Secret PIN</h3>
+        <button type="button" class="close-x" id="closePinBtn">&#10005;</button>
+      </div>
+      <div class="field-group" style="margin-top: 16px;">
+        <label for="pinInput">Secret PIN (Default: 1234)</label>
+        <input type="password" id="pinInput" maxlength="10" placeholder="Enter PIN" />
+      </div>
+      <button type="button" class="btn-gold" id="verifyPinBtn" style="width: 100%; justify-content: center;">Unlock Admin Panel</button>
+      <div class="save-status" id="pinErrorMsg" style="color: #f87171;"></div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="adminPanelModal">
+    <div class="admin-modal-box">
+      <div class="modal-top">
+        <h3 style="color: #facc15; font-size: 20px;">MGSML SKY Admin Control Panel</h3>
+        <button type="button" class="close-x" id="closeAdminPanelBtn">&#10005;</button>
+      </div>
+      <div class="admin-subcard" style="margin-top: 16px;">
+        <h4>1. Secret PIN Security Settings</h4>
+        <div class="grid-2">
+          <div class="field-group">
+            <label for="newPinInput">New PIN Selection</label>
+            <input type="text" id="newPinInput" maxlength="10" placeholder="Enter new PIN (e.g. 5678)" />
+          </div>
+          <div class="field-group" style="display: flex; align-items: flex-end;">
+            <button type="button" class="btn-gold" id="savePinBtn" style="width: 100%; justify-content: center;">Save PIN</button>
+          </div>
+        </div>
+        <div class="save-status" id="pinSaveStatus"></div>
+      </div>
+
+      <div class="admin-subcard">
+        <h4>2. Top Broadcast Bar Settings</h4>
+        <div class="field-group">
+          <label for="admBroadcast">Broadcast Banner Message</label>
+          <input type="text" id="admBroadcast" />
+        </div>
+        <button type="button" class="btn-gold" id="saveBroadcastBtn">Save Broadcast</button>
+        <div class="save-status" id="broadcastSaveStatus"></div>
+      </div>
+
+      <div class="admin-subcard">
+        <h4>3. Daily / Weekly / Update News Screenboard</h4>
+        <div class="grid-2">
+          <div class="field-group">
+            <label for="admNewsCategory">News Category</label>
+            <select id="admNewsCategory">
+              <option value="Daily News">Daily News</option>
+              <option value="Weekly News">Weekly News</option>
+              <option value="Update News">Update News</option>
+              <option value="Roadmap &amp; Launch">Roadmap &amp; Launch</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="admNewsTitle">News Headline</label>
+            <input type="text" id="admNewsTitle" />
+          </div>
+        </div>
+        <div class="field-group">
+          <label for="admNewsBody">Full News Details</label>
+          <textarea id="admNewsBody" rows="4"></textarea>
+        </div>
+        <div class="grid-2">
+          <div class="field-group">
+            <label for="admNewsPhotoUrl">Photo / Image URL</label>
+            <input type="text" id="admNewsPhotoUrl" placeholder="https://..." />
+          </div>
+          <div class="field-group">
+            <label for="admNewsPhotoFile">Or Upload Photo from Device</label>
+            <input type="file" id="admNewsPhotoFile" accept="image/*" />
+          </div>
+        </div>
+        <div class="grid-2">
+          <div class="field-group">
+            <label for="admNewsYoutube">News YouTube Video Link (Optional)</label>
+            <input type="text" id="admNewsYoutube" placeholder="https://youtube.com/..." />
+          </div>
+          <div class="field-group">
+            <label for="admNewsFacebook">News Facebook Post Link (Optional)</label>
+            <input type="text" id="admNewsFacebook" placeholder="https://www.facebook.com/..." />
+          </div>
+        </div>
+        <button type="button" class="btn-gold" id="saveNewsBtn">Save News</button>
+        <div class="save-status" id="newsSaveStatus"></div>
+      </div>
+
+      <div class="admin-subcard">
+        <h4>4. All Official Websites, Max Grid Browser, GitHub &amp; Social Media Links</h4>
+        <div class="grid-2">
+          <div class="field-group"><label for="linkMainProject">MGSML Sky Project Main Link</label><input type="text" id="linkMainProject" /></div>
+          <div class="field-group"><label for="linkMaxGridBrowser">Max Grid Browser Link</label><input type="text" id="linkMaxGridBrowser" /></div>
+          <div class="field-group"><label for="linkGithubMain">GitHub Main Profile Link</label><input type="text" id="linkGithubMain" /></div>
+          <div class="field-group"><label for="linkGithubPages">GitHub Pages Website Link</label><input type="text" id="linkGithubPages" /></div>
+          <div class="field-group"><label for="linkNewsBlog">Blogger / Official News Site Link</label><input type="text" id="linkNewsBlog" /></div>
+          <div class="field-group"><label for="linkGmail">Official Support Gmail</label><input type="text" id="linkGmail" /></div>
+          <div class="field-group"><label for="linkTgBot">Telegram Support Bot Link</label><input type="text" id="linkTgBot" /></div>
+          <div class="field-group"><label for="linkTgChannel">Telegram Channel Link</label><input type="text" id="linkTgChannel" /></div>
+          <div class="field-group"><label for="linkTgGroup">Telegram Group Link</label><input type="text" id="linkTgGroup" /></div>
+          <div class="field-group"><label for="linkYoutube">YouTube Channel Link</label><input type="text" id="linkYoutube" /></div>
+          <div class="field-group"><label for="linkFacebook">Facebook Page / Profile Link</label><input type="text" id="linkFacebook" /></div>
+          <div class="field-group"><label for="linkInstagram">Instagram Link</label><input type="text" id="linkInstagram" /></div>
+          <div class="field-group"><label for="linkTwitter">Twitter (X) Link</label><input type="text" id="linkTwitter" /></div>
+        </div>
+        <button type="button" class="btn-gold" id="saveLinksBtn">Save Links</button>
+        <div class="save-status" id="linksSaveStatus"></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const PIN_KEY = "mgsml_sites_admin_pin_v1";
+    const DATA_KEY = "mgsml_sites_hub_data_v6";
+
+    const defaultHubData = {
+      broadcast: "Official Birthday: December 25, 2026 (Concept since 2000)! Sky & Bullish mining live, Joker rolling out, EyeLook & 20-token hub ahead.",
+      newsCategory: "Daily News",
+      newsTitle: "Official Birthday Dec 25, 2026 - Sky & Bullish Mining Live",
+      newsBody:
+        "MGSML SKY PROJECT celebrates its official birthday on December 25, 2026 (concept origin: 2000), built by the MaxGrit Apps Studio team.\n\n- Live & Rollout: Sky Token and Bullish Token mining are active with Joker Token rolling out as part of our 20-token ecosystem.\n- Studio & Ecosystem: Custom software/apps sales, brochures, app-store hub, EyeLook video monetization, Sky Exchange, games, and shopping.",
+      newsPhoto: "",
+      newsYoutube: "https://youtube.com",
+      newsFacebook: "https://www.facebook.com/profile.php?id=61597163673753",
+      links: {
+        mainProject: "https://mgsml-sky.github.io/Mgsml-Sky-Project-HeadVersion/",
+        maxGridBrowser: "https://mexgrid.github.io/mexgrid-browser/",
+        githubMain: "https://github.com/mgsml-sky",
+        githubPages: "https://mgsml-sky.github.io/Mgsml-Sky-Project-HeadVersion/",
+        newsBlog: "https://mgsmlskyproject.blogspot.com/",
+        gmail: "mgsmlskyprojectofficial@gmail.com",
+        tgBot: "https://t.me/mgsml_sky_official_bot",
+        tgChannel: "https://t.me/mgsml_sky_official_update",
+        tgGroup: "https://t.me/mgsml_support",
+        youtube: "https://youtube.com",
+        facebook: "https://www.facebook.com/profile.php?id=61597163673753",
+        instagram: "https://instagram.com",
+        twitter: "https://x.com/mgsmlskyproject"
+      }
+    };
+
+    function isSafeUrl(url) {
+      if (!url) return false;
+      const clean = String(url).trim();
+      if (!clean || clean === "#") return false;
+      if (/^mailto:/i.test(clean)) return true;
+      const candidate = /^https?:\/\//i.test(clean) ? clean : `https://${clean}`;
+      try {
+        const parsed = new URL(candidate);
+        return parsed.protocol === "https:" || parsed.protocol === "http:";
+      } catch {
+        return false;
+      }
+    }
+
+    function openExternalLink(url, e) {
+      if (!isSafeUrl(url)) return;
+      const clean = String(url).trim();
+      if (e) e.preventDefault();
+      if (/^mailto:/i.test(clean)) {
+        window.location.href = clean;
+        return;
+      }
+      const finalUrl = /^https?:\/\//i.test(clean) ? clean : `https://${clean}`;
+      window.open(finalUrl, "_blank", "noopener,noreferrer");
+    }
+
+    function getStoredPin() {
+      return localStorage.getItem(PIN_KEY) || "1234";
+    }
+
+    function loadHubData() {
+      try {
+        const raw = localStorage.getItem(DATA_KEY);
+        if (!raw) return JSON.parse(JSON.stringify(defaultHubData));
+        const parsed = JSON.parse(raw);
+        return {
+          ...defaultHubData,
+          ...parsed,
+          links: { ...defaultHubData.links, ...(parsed.links || {}) }
+        };
+      } catch {
+        return JSON.parse(JSON.stringify(defaultHubData));
+      }
+    }
+
+    function persistHubData() {
+      localStorage.setItem(DATA_KEY, JSON.stringify(hubData));
+    }
+
+    let hubData = loadHubData();
+
+    function applyHubDataToUI() {
+      document.getElementById("topBroadcastText").textContent = hubData.broadcast;
+      document.getElementById("frontNewsCategory").textContent = hubData.newsCategory;
+      document.getElementById("frontNewsTitle").textContent = hubData.newsTitle;
+      const shortText = hubData.newsBody.length > 180 ? hubData.newsBody.slice(0, 177) + "..." : hubData.newsBody;
+      document.getElementById("frontNewsSummary").textContent = shortText;
+
+      const thumbBox = document.getElementById("frontNewsThumbBox");
+      thumbBox.textContent = "";
+      const photo = (hubData.newsPhoto || "").trim();
+      const validPhoto = photo && (/^data:image\/(png|jpe?g|webp|gif);base64,/i.test(photo) || isSafeUrl(photo));
+      if (validPhoto) {
+        const img = document.createElement("img");
+        img.src = photo;
+        img.alt = "News Preview";
+        thumbBox.appendChild(img);
+      } else {
+        const info = document.createElement("div");
+        info.style.cssText = "text-align:center;padding:18px;color:#93c5fd;font-weight:800;font-size:15px;";
+        info.textContent = `MGSML ${hubData.newsCategory}`;
+        const sub = document.createElement("div");
+        sub.style.cssText = "font-size:13.5px;color:#cbd5e1;margin-top:4px;";
+        sub.textContent = 'Tap "Read Full-Screen News" for complete update';
+        info.appendChild(sub);
+        thumbBox.appendChild(info);
+      }
+
+      const L = hubData.links;
+      const heroBtn = document.getElementById("heroMainLink");
+      heroBtn.href = isSafeUrl(L.mainProject) ? L.mainProject : "#";
+      heroBtn.onclick = (e) => openExternalLink(L.mainProject, e);
+
+      const heroBrowserBtn = document.getElementById("heroBrowserLink");
+      heroBrowserBtn.href = isSafeUrl(L.maxGridBrowser) ? L.maxGridBrowser : "#";
+      heroBrowserBtn.onclick = (e) => openExternalLink(L.maxGridBrowser, e);
+
+      const gmailClean = (L.gmail || "mgsmlskyprojectofficial@gmail.com").trim();
+      const gmailHref = gmailClean.toLowerCase().startsWith("mailto:") ? gmailClean : `mailto:${gmailClean}`;
+      const gmailEl = document.getElementById("supportGmailLink");
+      gmailEl.href = gmailHref;
+      gmailEl.textContent = gmailClean.replace(/^mailto:/i, "");
+      gmailEl.onclick = (e) => openExternalLink(gmailHref, e);
+
+      const tgBotEl = document.getElementById("supportTgBotLink");
+      tgBotEl.href = isSafeUrl(L.tgBot) ? L.tgBot : "#";
+      tgBotEl.textContent = L.tgBot || "Open Telegram Support Bot";
+      tgBotEl.onclick = (e) => openExternalLink(L.tgBot, e);
+
+      const tgChEl = document.getElementById("supportTgChannelLink");
+      tgChEl.href = isSafeUrl(L.tgChannel) ? L.tgChannel : "#";
+      tgChEl.textContent = L.tgChannel || "Join Telegram Channel";
+      tgChEl.onclick = (e) => openExternalLink(L.tgChannel, e);
+
+      const ytBottomEl = document.getElementById("bottomYoutubeBtn");
+      ytBottomEl.href = isSafeUrl(L.youtube) ? L.youtube : "#";
+      ytBottomEl.onclick = (e) => openExternalLink(L.youtube, e);
+
+      const linkItems = [
+        { label: "MGSML Sky Main Portal", url: L.mainProject, highlight: false },
+        { label: "Max Grid Browser", url: L.maxGridBrowser, highlight: true },
+        { label: "GitHub Main Profile", url: L.githubMain, highlight: false },
+        { label: "GitHub Pages Website", url: L.githubPages, highlight: false },
+        { label: "Blogger Official Site", url: L.newsBlog, highlight: false },
+        { label: "Telegram Group", url: L.tgGroup, highlight: false },
+        { label: "Telegram Channel", url: L.tgChannel, highlight: false },
+        { label: "Telegram Bot", url: L.tgBot, highlight: false },
+        { label: "YouTube Channel", url: L.youtube, highlight: false },
+        { label: "Facebook", url: L.facebook, highlight: false },
+        { label: "Twitter (X)", url: L.twitter, highlight: false },
+        { label: "Instagram", url: L.instagram, highlight: false }
+      ];
+
+      const grid = document.getElementById("publicLinksGrid");
+      grid.textContent = "";
+      linkItems.forEach((item) => {
+        const a = document.createElement("a");
+        a.className = item.highlight ? "social-btn browser-highlight" : "social-btn";
+        a.href = isSafeUrl(item.url) ? item.url : "#";
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        const spanLabel = document.createElement("span");
+        spanLabel.textContent = item.label;
+        const spanArrow = document.createElement("span");
+        spanArrow.textContent = "->";
+        a.append(spanLabel, spanArrow);
+        a.addEventListener("click", (e) => openExternalLink(item.url, e));
+        grid.appendChild(a);
+      });
+    }
+
+    const menuDrawer = document.getElementById("menuDrawer");
+    function closeDrawer() {
+      menuDrawer.classList.remove("open");
+    }
+    document.getElementById("openMenuBtn").addEventListener("click", () => menuDrawer.classList.add("open"));
+    document.getElementById("closeMenuBtn").addEventListener("click", closeDrawer);
+    menuDrawer.addEventListener("click", (e) => {
+      if (e.target === menuDrawer) closeDrawer();
+    });
+
+    const fullNewsModal = document.getElementById("fullNewsModal");
+    document.getElementById("openFullNewsBtn").addEventListener("click", () => {
+      document.getElementById("modalNewsCategory").textContent = hubData.newsCategory;
+      document.getElementById("modalNewsTitle").textContent = hubData.newsTitle;
+      document.getElementById("modalNewsBody").textContent = hubData.newsBody;
+
+      const imgWrap = document.getElementById("modalNewsImageWrap");
+      const imgEl = document.getElementById("modalNewsImg");
+      const photo = (hubData.newsPhoto || "").trim();
+      if (photo && (/^data:image\/(png|jpe?g|webp|gif);base64,/i.test(photo) || isSafeUrl(photo))) {
+        imgEl.src = photo;
+        imgWrap.style.display = "block";
+      } else {
+        imgEl.src = "";
+        imgWrap.style.display = "none";
+      }
+
+      const ytBtn = document.getElementById("modalYoutubeLink");
+      ytBtn.style.display = isSafeUrl(hubData.newsYoutube) ? "inline-flex" : "none";
+      ytBtn.href = isSafeUrl(hubData.newsYoutube) ? hubData.newsYoutube : "#";
+      ytBtn.onclick = (e) => openExternalLink(hubData.newsYoutube, e);
+
+      const fbBtn = document.getElementById("modalFacebookLink");
+      fbBtn.style.display = isSafeUrl(hubData.newsFacebook) ? "inline-flex" : "none";
+      fbBtn.href = isSafeUrl(hubData.newsFacebook) ? hubData.newsFacebook : "#";
+      fbBtn.onclick = (e) => openExternalLink(hubData.newsFacebook, e);
+
+      fullNewsModal.classList.add("open");
+    });
+    document.getElementById("closeFullNewsBtn").addEventListener("click", () => fullNewsModal.classList.remove("open"));
+    fullNewsModal.addEventListener("click", (e) => {
+      if (e.target === fullNewsModal) fullNewsModal.classList.remove("open");
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        closeDrawer();
+        fullNewsModal.classList.remove("open");
+        pinModal.classList.remove("open");
+      }
+    });
+
+    const pinModal = document.getElementById("pinModal");
+    const adminPanelModal = document.getElementById("adminPanelModal");
+    const pinInput = document.getElementById("pinInput");
+    const pinErrorMsg = document.getElementById("pinErrorMsg");
+
+    document.getElementById("drawerAdminBtn").addEventListener("click", () => {
+      closeDrawer();
+      pinInput.value = "";
+      pinErrorMsg.textContent = "";
+      pinModal.classList.add("open");
+    });
+    document.getElementById("closePinBtn").addEventListener("click", () => pinModal.classList.remove("open"));
+
+    function populateAdminFields() {
+      document.getElementById("newPinInput").value = "";
+      document.getElementById("pinSaveStatus").textContent = "";
+      document.getElementById("broadcastSaveStatus").textContent = "";
+      document.getElementById("newsSaveStatus").textContent = "";
+      document.getElementById("linksSaveStatus").textContent = "";
+
+      document.getElementById("admBroadcast").value = hubData.broadcast;
+      document.getElementById("admNewsCategory").value = hubData.newsCategory;
+      document.getElementById("admNewsTitle").value = hubData.newsTitle;
+      document.getElementById("admNewsBody").value = hubData.newsBody;
+      document.getElementById("admNewsPhotoUrl").value = hubData.newsPhoto || "";
+      document.getElementById("admNewsYoutube").value = hubData.newsYoutube || "";
+      document.getElementById("admNewsFacebook").value = hubData.newsFacebook || "";
+
+      const L = hubData.links;
+      document.getElementById("linkMainProject").value = L.mainProject || "";
+      document.getElementById("linkMaxGridBrowser").value = L.maxGridBrowser || "";
+      document.getElementById("linkGithubMain").value = L.githubMain || "";
+      document.getElementById("linkGithubPages").value = L.githubPages || "";
+      document.getElementById("linkNewsBlog").value = L.newsBlog || "";
+      document.getElementById("linkGmail").value = L.gmail || "";
+      document.getElementById("linkTgBot").value = L.tgBot || "";
+      document.getElementById("linkTgChannel").value = L.tgChannel || "";
+      document.getElementById("linkTgGroup").value = L.tgGroup || "";
+      document.getElementById("linkYoutube").value = L.youtube || "";
+      document.getElementById("linkFacebook").value = L.facebook || "";
+      document.getElementById("linkInstagram").value = L.instagram || "";
+      document.getElementById("linkTwitter").value = L.twitter || "";
+    }
+
+    document.getElementById("verifyPinBtn").addEventListener("click", () => {
+      if (pinInput.value.trim() === getStoredPin()) {
+        pinModal.classList.remove("open");
+        populateAdminFields();
+        adminPanelModal.classList.add("open");
+      } else {
+        pinErrorMsg.textContent = "Incorrect Secret PIN. Try again.";
+      }
+    });
+    document.getElementById("closeAdminPanelBtn").addEventListener("click", () => adminPanelModal.classList.remove("open"));
+
+    document.getElementById("savePinBtn").addEventListener("click", () => {
+      const nextPin = document.getElementById("newPinInput").value.trim();
+      const statusEl = document.getElementById("pinSaveStatus");
+      if (!nextPin || nextPin.length < 4) {
+        statusEl.style.color = "#f87171";
+        statusEl.textContent = "Please enter at least 4 digits/characters for the new PIN.";
+        return;
+      }
+      localStorage.setItem(PIN_KEY, nextPin);
+      document.getElementById("newPinInput").value = "";
+      statusEl.style.color = "#4ade80";
+      statusEl.textContent = "Secret PIN saved.";
+    });
+
+    document.getElementById("saveBroadcastBtn").addEventListener("click", () => {
+      hubData.broadcast = document.getElementById("admBroadcast").value.trim() || defaultHubData.broadcast;
+      persistHubData();
+      applyHubDataToUI();
+      document.getElementById("broadcastSaveStatus").textContent = "Broadcast message saved.";
+    });
+
+    document.getElementById("admNewsPhotoFile").addEventListener("change", (e) => {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        document.getElementById("admNewsPhotoUrl").value = String(reader.result || "");
+      };
+      reader.readAsDataURL(file);
+    });
+
+    document.getElementById("saveNewsBtn").addEventListener("click", () => {
+      hubData.newsCategory = document.getElementById("admNewsCategory").value;
+      hubData.newsTitle = document.getElementById("admNewsTitle").value.trim() || defaultHubData.newsTitle;
+      hubData.newsBody = document.getElementById("admNewsBody").value.trim() || defaultHubData.newsBody;
+      hubData.newsPhoto = document.getElementById("admNewsPhotoUrl").value.trim();
+      hubData.newsYoutube = document.getElementById("admNewsYoutube").value.trim();
+      hubData.newsFacebook = document.getElementById("admNewsFacebook").value.trim();
+      persistHubData();
+      applyHubDataToUI();
+      document.getElementById("newsSaveStatus").textContent = "News screenboard saved.";
+    });
+
+    document.getElementById("saveLinksBtn").addEventListener("click", () => {
+      hubData.links = {
+        mainProject: document.getElementById("linkMainProject").value.trim(),
+        maxGridBrowser: document.getElementById("linkMaxGridBrowser").value.trim(),
+        githubMain: document.getElementById("linkGithubMain").value.trim(),
+        githubPages: document.getElementById("linkGithubPages").value.trim(),
+        newsBlog: document.getElementById("linkNewsBlog").value.trim(),
+        gmail: document.getElementById("linkGmail").value.trim(),
+        tgBot: document.getElementById("linkTgBot").value.trim(),
+        tgChannel: document.getElementById("linkTgChannel").value.trim(),
+        tgGroup: document.getElementById("linkTgGroup").value.trim(),
+        youtube: document.getElementById("linkYoutube").value.trim(),
+        facebook: document.getElementById("linkFacebook").value.trim(),
+        instagram: document.getElementById("linkInstagram").value.trim(),
+        twitter: document.getElementById("linkTwitter").value.trim()
+      };
+      persistHubData();
+      applyHubDataToUI();
+      document.getElementById("linksSaveStatus").textContent = "All links saved.";
+    });
+
+    applyHubDataToUI();
+  </script>
+</body>
+</html>
